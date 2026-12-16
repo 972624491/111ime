@@ -1,7 +1,1 @@
-{
-  "latestVersion": "1.0.3",
-  "url": "https://github.com/972624491/111ime/releases/latest/download/111ime.zip",
-  "sha256": "035540f4299c8895e8f07bfd03320a5ac60f873393d08201b9441f97d92f80e1",
-  "notes": "1.0.3：不再独占——装 111 不会关掉、删除其他输入法，也不改动它们的开机自启和系统输入法列表，大家可以共存",
-  "rolloutPercent": 100
-}
+{"latestVersion":"1.0.5","url":"https://github.com/972624491/111ime/releases/latest/download/111ime.zip","sha256":"ce583a5c101d52ba4346c43be4793601bec6d35406894c23133453d7b0c0d3d9","notes":"1.0.5：改名叫「111笔画输入法」；装完自动弹使用教程；教程里有「反馈问题」按钮，写意见直接发邮件给作者","rolloutPercent":100}
