@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.0.0",
+  "latestVersion": "1.1.0",
   "url": "https://github.com/972624491/111ime/releases/latest/download/111ime.zip",
   "sha256": "54253710af784587dc5dadaba35e77118bf6f94bb9c800532442b1ea58765b0e",
-  "notes": "第一版：笔画输入，小键盘打字、主键盘选字，回车直接发送",
+  "notes": "测试新版提示：修了候选窗闪烁",
   "rolloutPercent": 100
 }
