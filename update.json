@@ -1,0 +1,7 @@
+{
+  "latestVersion": "1.0.0",
+  "url": "https://fastly.jsdelivr.net/gh/972624491/111ime@main/111输入法.zip",
+  "sha256": "54253710af784587dc5dadaba35e77118bf6f94bb9c800532442b1ea58765b0e",
+  "notes": "第一版：笔画输入，小键盘打字、主键盘选字，回车直接发送",
+  "rolloutPercent": 100
+}
