@@ -1,1 +1,1 @@
-{"latestVersion":"1.0.6","url":"https://github.com/972624491/111ime/releases/latest/download/111ime.zip","sha256":"82d728e0531964e27f99cb5604379b1cde089d9a8a7c0938dc0ccbd62c3cd35e","notes":"1.0.6：不打字时候选窗自动收起，不再挂在桌面或挡在别的输入法上；托盘设置里可勾「一直显示」；修了按住 Ctrl+Shift 会连续轮换的问题","rolloutPercent":100}
+{"latestVersion":"1.0.7","url":"https://github.com/972624491/111ime/releases/latest/download/111ime.zip","sha256":"6bc849b2e05af1a588337a9075aa8f46935644b4a36e70a10afe16b5ba892fed","notes":"1.0.7：候选窗只挂在输入框旁边；双击轮换到电脑自带输入法时本程序窗口完全收起；不再改系统输入法（修好乱码）；修好打不出字、F12无反应、小键盘灯灭、连按乱切","rolloutPercent":100}
