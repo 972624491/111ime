@@ -1,1 +1,1 @@
-{"latestVersion":"1.0.9","url":"https://github.com/972624491/111ime/releases/latest/download/111ime.zip","sha256":"96a99e39d3739b698604350f2bccbc95d3061f986512f60da6bb5e360e5cb29c","notes":"1.0.9：输入框贴着屏幕最下面时候选窗翻到上方，不压你正在打的那行；皮肤字号调大后行高自动加高；安装包解开就是「111笔画输入法」一个文件夹","rolloutPercent":100}
+{"latestVersion":"1.0.8","url":"https://github.com/972624491/111ime/releases/latest/download/111ime.zip","sha256":"aef6aeaaa3885200ffa5e541d95d122f9847b2b5e8596fa34112992b26f8416c","notes":"1.0.8：点候选不再丢字、习惯上字真正生效、粘贴不占你剪贴板、手写板更顺；候选窗贴底边自动翻上方；皮肤字号调大行高跟着涨","rolloutPercent":100}
