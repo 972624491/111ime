@@ -51,6 +51,12 @@
   .note{background:#fff8f7;border:1px solid #f3d6d2;border-radius:10px;padding:14px 16px;font-size:14.5px;color:#7a3b32}
   footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);color:var(--sub);font-size:13.5px;text-align:center}
   footer a{color:var(--brand);text-decoration:none}
+  .mirror{margin-top:18px;background:#fff;border:1px dashed #d8b9b4;border-radius:12px;padding:14px 16px;font-size:14px;color:var(--sub);line-height:1.7}
+  .mirror b{color:var(--text);display:block;margin-bottom:4px}
+  .mirror a{color:var(--brand);text-decoration:none;word-break:break-all}
+  .mirror ul{padding-left:18px;margin:8px 0}
+  .mirror li{margin:4px 0}
+  .mirror .tip{font-size:12.5px;color:#9a9aa0;margin-top:6px}
 </style>
 </head>
 <body>
@@ -66,6 +72,18 @@
     <a class="btn" href="https://github.com/972624491/111ime/releases/latest/download/111ime-setup.exe">一键下载安装（exe）</a>
     <div class="meta">当前版本 1.1.0 · 下完双击就装完，一路默认 · 绿色免安装 · 无广告</div>
     <div class="meta">要压缩包版？<a href="https://github.com/972624491/111ime/releases/latest/download/111ime.zip">111ime.zip</a>（解压后双击里面的「安装.exe」）</div>
+  </div>
+
+  <div class="mirror">
+    <b>点「一键下载」没反应、或者一直转圈？</b>
+    本站和安装包都放在 GitHub 上，国内部分网络（尤其是手机流量）连 GitHub 会超时。用下面任一镜像链接，下到的是同一个安装包（v1.1.0）：
+    <ul>
+      <li><a href="https://ghproxy.net/https://github.com/972624491/111ime/releases/download/v1.1.0/111ime-setup.exe">镜像 1 · 111ime-setup.exe</a>　约 3.2 MB</li>
+      <li><a href="https://gh-proxy.com/https://github.com/972624491/111ime/releases/download/v1.1.0/111ime-setup.exe">镜像 2 · 111ime-setup.exe</a>　约 3.2 MB</li>
+      <li><a href="https://ghproxy.net/https://github.com/972624491/111ime/releases/download/v1.1.0/111ime.zip">压缩包镜像 · 111ime.zip</a>　约 2.8 MB</li>
+    </ul>
+    镜像速度不快（几十 KB/s），3.2 MB 大概 1～2 分钟，请等它下完。下完先看大小：<b>3,260,416 字节</b> 就是完整原包；压缩包是 <b>2,828,006 字节</b>。
+    <div class="tip">如果整页都打不开，把上面任意一条镜像链接复制到手机浏览器，也能直接下。</div>
   </div>
 
   <h2>为什么用它</h2>
@@ -93,7 +111,7 @@
 
   <h2>安装</h2>
   <ul>
-    <li>下载 <code>111ime-setup.exe</code>，双击它——不用解压，不用选路径，装到 <code>C:\111笔画输入法</code>。</li>
+    <li>下载 <code>111ime-setup.exe</code>，双击它——不用解压，不用选路径，装到 <code>C:\111笔画输入法</code>。（直连下不动就用上面那组镜像链接。）</li>
     <li>装完自动做好开机自启（管理员权限、不弹窗）、桌面图标，并弹出使用教程。</li>
     <li>想卸载（两种都行）：打开 <b>设置 → 应用 → 已安装的应用</b>，找到「111笔画输入法」点「···」→ 卸载；或者直接双击安装文件夹里的「卸载.exe」。</li>
     <li>卸载会自动做完：关掉 111、删开机自启、删桌面图标、删系统里的这条记录、删整个安装文件夹（打字习惯会一起删）。</li>
